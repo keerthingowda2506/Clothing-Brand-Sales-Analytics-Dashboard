@@ -181,7 +181,7 @@ Through this project, I gained practical experience in:
 
 **BCA Student | Aspiring Data Analyst**
 
-GitHub: [Add your GitHub profile URL here]
+GitHub: https://github.com/keerthingowda2506
 
 ---
 

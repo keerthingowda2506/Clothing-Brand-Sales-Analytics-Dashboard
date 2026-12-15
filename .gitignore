@@ -1,0 +1,22 @@
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Git files
+.git/
+
+# Submission package and duplicate folder
+Clothing_Sales_Analytics_Submission.zip
+Final_Submission/
+
+# Original uncleaned dataset
+Snitch_Fashion_Sales_Uncleaned.csv.csv
